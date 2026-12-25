@@ -1,0 +1,1 @@
+Original-to-output workflow: source files are preserved under `data/original/`; the supplied practice CSV is copied to `data/working/practice-input.csv`; `src/sensor_interface.py` validates the working copy; only valid input produces `data/working/validated-output.csv`. Validation evidence is recorded under `evidence/`.

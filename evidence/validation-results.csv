@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (supplied 24-row practice CSV),24 records accepted; output CSV created with six fields,PASS: 24 records validated; validated-output.csv created with 24 data rows,PASS,evidence/test-log.txt; data/working/validated-output.csv
+T02,Empty or missing-input case (empty record collection),Reject input with 'input contains no records',PASS: unit test confirmed empty record collection is rejected,PASS,evidence/test-log.txt
+T03,Constraint violation (synthetic sensor key 'humidity'),Reject record with unsupported sensor,PASS: unit test confirmed unsupported sensor 'humidity' is reported,PASS,evidence/test-log.txt

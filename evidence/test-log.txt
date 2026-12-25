@@ -1,0 +1,22 @@
+SWYNEX Task 01 — Validation Evidence
+Command: python -m unittest discover -s tests -v
+Environment: Python 3; standard-library unittest
+
+Observed test results:
+- test_constraint_violation_unsupported_sensor ... ok
+- test_empty_input ... ok
+- test_normal_supplied_dataset ... ok
+
+Ran 3 tests.
+Result: OK
+
+Normal-case application run:
+PASS: 24 records validated.
+Output written: data/working/validated-output.csv
+
+Additional output check:
+- Validated output contains 24 data records.
+- Output preserves the six required columns:
+  sample_id, timestamp, sensor, value, threshold, status
+
+All three validation tests completed successfully. The test cases and expected/observed outcomes are listed in validation-results.csv.
